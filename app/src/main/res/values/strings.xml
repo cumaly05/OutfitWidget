@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">출근 옷차림</string>
+    <string name="widget_name">출근 옷차림</string>
+    <string name="widget_desc">출퇴근 시간 기온으로 옷차림을 추천하고, 비·눈 예보를 알려줘요</string>
+</resources>
